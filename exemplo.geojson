@@ -1,0 +1,15 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {"name": "Ponto demonstrativo"},
+      "geometry": {"type": "Point", "coordinates": [-49.2733, -25.4284]}
+    },
+    {
+      "type": "Feature",
+      "properties": {"name": "Segundo ponto demonstrativo"},
+      "geometry": {"type": "Point", "coordinates": [-49.2800, -25.4300]}
+    }
+  ]
+}

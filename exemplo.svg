@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="240" viewBox="0 0 640 240">
+  <rect x="10" y="10" width="620" height="220" rx="18" fill="#f1f5f9" stroke="#334155" stroke-width="2"/>
+  <circle cx="110" cy="120" r="42" fill="#0ea5e9"/>
+  <path d="M180 120 H280" stroke="#334155" stroke-width="4"/>
+  <path d="M267 108 L282 120 L267 132" fill="none" stroke="#334155" stroke-width="4"/>
+  <rect x="310" y="80" width="230" height="80" rx="12" fill="#86efac" stroke="#166534" stroke-width="2"/>
+  <text x="110" y="190" font-family="sans-serif" font-size="16" text-anchor="middle" fill="#0f172a">Commit</text>
+  <text x="425" y="126" font-family="sans-serif" font-size="22" text-anchor="middle" fill="#14532d">Pipeline OK</text>
+</svg>

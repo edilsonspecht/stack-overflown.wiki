@@ -1,0 +1,4 @@
+servico,ambiente,status,duracao_segundos
+android-build,HOM,success,142
+ios-build,HOM,success,188
+security-scan,HOM,warning,76
