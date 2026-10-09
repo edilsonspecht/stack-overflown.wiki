@@ -24,7 +24,7 @@ Substitua os números por Issues ou PRs reais do repositório.
 
 ## Checklist de PR
 
-- [ ] Build concluído
+- [x] Build concluído
 - [ ] Testes unitários concluídos
 - [ ] Análise estática concluída
 - [ ] Segurança validada
